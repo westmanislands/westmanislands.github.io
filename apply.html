@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=photo-gallery">
+    <link rel="stylesheet" href="styles.css?v=all-page-text-reveal">
     <script src="script.js?v=photo-gallery" defer></script>
   </head>
   <body>
@@ -43,31 +43,33 @@
     <main id="top" tabindex="-1">
       <section class="application-section" aria-labelledby="application-title">
         <div class="application-inner">
-          <p class="eyebrow">Join the community</p>
-          <h1 id="application-title">Westman Islands application.</h1>
-          <p class="application-intro">Tell us a little about yourself and how you’d like to be part of the Westman Islands community.</p>
-          <p class="application-delivery-note" id="application-status">Your application will be sent to the site owner through Formspree. Use a working Discord username so they can contact you.</p>
+          <div class="application-heading reveal">
+            <p class="eyebrow">Join the community</p>
+            <h1 id="application-title">Westman Islands application.</h1>
+            <p class="application-intro">Tell us a little about yourself and how you’d like to be part of the Westman Islands community.</p>
+            <p class="application-delivery-note" id="application-status">Your application will be sent to the site owner through Formspree. Use a working Discord username so they can contact you.</p>
+          </div>
 
           <form class="application-form" action="https://formspree.io/f/mgayqenw" method="POST" aria-describedby="application-status">
             <input type="hidden" name="_subject" value="New Westman Islands application">
             <input class="form-honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-            <div class="application-question">
+            <div class="application-question reveal">
               <label for="minecraft-name"><span>Question 01</span>What is your Minecraft username?</label>
               <input id="minecraft-name" name="minecraft-username" type="text" maxlength="32" autocomplete="off" required>
             </div>
-            <div class="application-question">
+            <div class="application-question reveal">
               <label for="discord-name"><span>Question 02</span>What is your Discord username?</label>
               <input id="discord-name" name="discord-username" type="text" maxlength="32" autocomplete="off" required>
             </div>
-            <div class="application-question">
+            <div class="application-question reveal">
               <label for="why-join"><span>Question 03</span>Why would you like to live on the Westman Islands?</label>
               <textarea id="why-join" name="why-join" rows="4" maxlength="1000" required></textarea>
             </div>
-            <div class="application-question">
+            <div class="application-question reveal">
               <label for="community-contribution"><span>Question 04</span>How would you like to contribute to the community?</label>
               <textarea id="community-contribution" name="community-contribution" rows="4" maxlength="1000" required></textarea>
             </div>
-            <div class="application-question">
+            <div class="application-question reveal">
               <fieldset>
                 <legend><span>Question 05</span>Will you follow the community rules and treat other members respectfully?</legend>
                 <label class="agree-label"><input name="community-rules" type="checkbox" value="yes" required> Yes, I agree.</label>
