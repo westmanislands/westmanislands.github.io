@@ -21,6 +21,10 @@ function updateLiveExperience() {
     : (progress < 0.74 ? 1 : Math.max(0, 1 - (progress - 0.74) / 0.26));
 
   liveScrollMark.style.setProperty("--intro-scale", scale.toFixed(3));
+  const blur = prefersReducedMotion || !liveIntro.classList.contains("home-intro")
+    ? 0
+    : 5.5 * Math.max(0, 1 - progress / 0.52);
+  liveScrollMark.style.setProperty("--intro-text-blur", `${blur.toFixed(2)}px`);
   liveScrollMark.style.opacity = opacity.toFixed(3);
   liveBottomBar.classList.toggle("is-hidden", window.scrollY > 36);
 }
