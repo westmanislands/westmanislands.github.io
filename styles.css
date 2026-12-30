@@ -296,8 +296,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .live-intro-art { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
 .live-intro-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(10, 20, 23, .38), rgba(10, 20, 23, .18) 45%, rgba(10, 20, 23, .78)); }
 .live-scroll-mark { display: flex; flex-direction: column; align-items: center; gap: 20px; max-width: 90vw; text-align: center; transform: scale(var(--intro-scale, 1)); transform-origin: center; will-change: transform, opacity; }
-.live-intro-flag { display: block; width: clamp(145px, 19vw, 275px); height: auto; border: 1px solid rgba(255, 255, 255, .75); border-radius: 22px; box-shadow: 0 22px 70px rgba(0, 0, 0, .28); }
-.live-scroll-mark h1 { margin: 0; color: var(--paper-bright); font: 400 clamp(42px, 7vw, 96px)/.95 "Instrument Serif", serif; letter-spacing: -.035em; text-shadow: 0 5px 35px rgba(0, 0, 0, .3); white-space: nowrap; }
+.live-intro-flag { display: block; width: clamp(210px, 32vw, 420px); height: auto; border: 1px solid rgba(255, 255, 255, .75); border-radius: 22px; box-shadow: 0 22px 70px rgba(0, 0, 0, .28); }
+.live-scroll-mark h1 { margin: 0; color: var(--paper-bright); font: 400 clamp(58px, 8.5vw, 128px)/.95 "Instrument Serif", serif; letter-spacing: -.035em; text-shadow: 0 5px 35px rgba(0, 0, 0, .3); white-space: nowrap; }
 .live-scroll-hint { position: absolute; bottom: 45px; left: 50%; display: flex; align-items: center; gap: 10px; margin: 0; color: rgba(242, 240, 232, .76); font: 600 8px/1 "Space Grotesk", sans-serif; letter-spacing: .16em; text-transform: uppercase; transform: translateX(-50%); }
 .live-scroll-hint span { color: var(--sea); font-size: 16px; }
 .live-bottom-bar { position: fixed; z-index: 19; right: 5.2%; bottom: 18px; left: 5.2%; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 62px; padding: 9px 12px 9px 22px; border: 1px solid rgba(242, 240, 232, .28); border-radius: 999px; background: rgba(16, 27, 32, .88); backdrop-filter: blur(14px); box-shadow: 0 12px 38px rgba(0, 0, 0, .2); transition: opacity .28s, transform .28s, visibility .28s; }
@@ -447,8 +447,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .live-intro { height: 175svh; }
   .live-intro-stage { min-height: 600px; }
   .live-scroll-mark { gap: 16px; }
-  .live-intro-flag { width: clamp(135px, 40vw, 210px); border-radius: 18px; }
-  .live-scroll-mark h1 { font-size: clamp(40px, 11vw, 62px); white-space: normal; }
+  .live-intro-flag { width: clamp(190px, 52vw, 280px); border-radius: 18px; }
+  .live-scroll-mark h1 { font-size: clamp(46px, 12vw, 72px); white-space: normal; }
   .live-scroll-hint { bottom: 38px; }
   .live-bottom-bar { right: 12px; bottom: 12px; left: 12px; justify-content: center; gap: 4px; min-height: 56px; padding: 6px; }
   .live-bottom-bar a { gap: 7px; padding: 13px 12px; font-size: 7px; letter-spacing: .08em; }
