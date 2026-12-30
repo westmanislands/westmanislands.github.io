@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b20">
+    <meta name="description" content="Preview the application to join the Westman Islands community.">
+    <title>Westman Islands — Application</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 48'%3E%3Cpath d='M20 2 37 8v20L20 46 3 28V8z' fill='none' stroke='%23b8d5cf' stroke-width='2'/%3E%3Cpath d='m10 29 7-13 4 8 4-6 6 11z' fill='%23b8d5cf'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html#top" aria-label="Westman Islands, home">
+        <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
+          <img src="assets/iceland-flag.png" alt="Iceland flag" width="32" height="23">
+          <img src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="32" height="23">
+        </span>
+        <span class="brand-name">Westman Islands</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="site-navigation" aria-label="Main navigation">
+        <a href="index.html#islands">The islands</a>
+        <a href="index.html#brands">Brands</a>
+        <a href="index.html#story">Our story</a>
+        <a href="index.html#leadership">Leadership</a>
+        <a href="index.html#community">Community</a>
+        <a class="nav-cta" href="https://discord.gg/3nk9cgcwuW" target="_blank" rel="noopener noreferrer">Find your place <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="application-section" aria-labelledby="application-title">
+        <div class="application-inner">
+          <p class="eyebrow">Join the community</p>
+          <h1 id="application-title">Westman Islands application.</h1>
+          <p class="application-intro">Tell us a little about yourself and how you’d like to be part of the Westman Islands community.</p>
+          <p class="application-preview-note" id="application-status">This is a preview. Applications are not being collected yet, and nothing entered here would be sent or saved.</p>
+
+          <form class="application-form" aria-describedby="application-status">
+            <fieldset disabled>
+              <div class="application-question">
+                <label for="minecraft-name"><span>Question 01</span>What is your Minecraft username?</label>
+                <input id="minecraft-name" name="minecraft-name" type="text" autocomplete="off">
+              </div>
+              <div class="application-question">
+                <label for="discord-name"><span>Question 02</span>What is your Discord username?</label>
+                <input id="discord-name" name="discord-name" type="text" autocomplete="off">
+              </div>
+              <div class="application-question">
+                <label for="why-join"><span>Question 03</span>Why would you like to join the Westman Islands?</label>
+                <textarea id="why-join" name="why-join" rows="4"></textarea>
+              </div>
+              <div class="application-question">
+                <label for="community-contribution"><span>Question 04</span>How would you like to contribute to the community?</label>
+                <textarea id="community-contribution" name="community-contribution" rows="4"></textarea>
+              </div>
+              <div class="application-question">
+                <fieldset>
+                  <legend><span>Question 05</span>Will you follow the community rules and treat other members respectfully?</legend>
+                  <label class="agree-label"><input name="community-rules" type="checkbox"> Yes, I agree.</label>
+                </fieldset>
+              </div>
+              <button class="button button-light application-submit" type="submit" disabled>Submit application <span aria-hidden="true">↗</span></button>
+            </fieldset>
+            <p class="application-submit-note">The submit button will be enabled once a response service is connected, so you can review applications safely.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="index.html#top" aria-label="Westman Islands, home">
+        <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
+          <img src="assets/iceland-flag.png" alt="Iceland flag" width="32" height="23">
+          <img src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="32" height="23">
+        </span>
+        <span class="brand-name">Westman Islands</span>
+      </a>
+      <p>Born of fire. Rooted in the sea.</p>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
