@@ -81,7 +81,7 @@ button { font: inherit; }
   overflow: hidden;
   background: #34484c;
 }
-.hero-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 42%; }
 .hero-shade {
   position: absolute;
   inset: 0;
@@ -89,15 +89,13 @@ button { font: inherit; }
     linear-gradient(90deg, rgba(12, 22, 25, .82) 0%, rgba(12, 22, 25, .32) 59%, rgba(12, 22, 25, .05) 100%),
     linear-gradient(0deg, rgba(12, 22, 25, .84) 0%, rgba(12, 22, 25, .08) 58%, rgba(12, 22, 25, .3) 100%);
 }
-.hero-map-stack { position: absolute; z-index: 2; top: 112px; right: 5.2%; width: clamp(240px, 25vw, 360px); }
+.hero-flag-position { position: absolute; z-index: 2; top: 112px; right: 5.2%; }
 .hero-flags { display: flex; justify-content: flex-end; gap: 9px; margin-bottom: 11px; }
 .hero-flag { display: inline-flex; align-items: center; gap: 7px; padding: 5px 8px; border: 1px solid rgba(242, 240, 232, .3); background: rgba(16, 27, 32, .72); backdrop-filter: blur(8px); }
 .hero-flag img { display: block; width: 32px; height: 23px; object-fit: cover; border: 1px solid rgba(255, 255, 255, .2); }
 .hero-flag span { color: rgba(242, 240, 232, .88); font: 600 7px/1 "Space Grotesk", sans-serif; letter-spacing: .11em; text-transform: uppercase; white-space: nowrap; }
-.hero-map { margin: 0; overflow: hidden; border: 1px solid rgba(242, 240, 232, .3); background: rgba(16, 27, 32, .88); box-shadow: 0 14px 45px rgba(0, 0, 0, .22); }
-.hero-map > img { display: block; width: 100%; height: auto; aspect-ratio: 1843 / 1117; object-fit: cover; }
-.hero-map figcaption { display: flex; justify-content: space-between; gap: 10px; padding: 10px 12px; color: rgba(242, 240, 232, .8); font: 500 7px/1 "Space Grotesk", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
-.hero-map figcaption span:last-child { color: var(--sea); }
+.story-flags { justify-content: flex-start; margin-top: 30px; margin-bottom: 0; }
+.footer-flags { flex-shrink: 0; margin: 0; }
 .hero-inner { position: relative; z-index: 1; width: 100%; padding: 0 5.2% 30px; }
 .eyebrow {
   margin: 0;
@@ -309,7 +307,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .hero { min-height: 690px; }
   .hero-inner { padding-right: 6%; padding-left: 6%; }
   .hero h1 { font-size: clamp(62px, 12vw, 104px); }
-  .hero-map-stack { top: 108px; right: 6%; width: min(36vw, 280px); }
+  .hero-flag-position { top: 108px; right: 6%; }
   .section { padding: 96px 7%; }
   .section-heading { column-gap: 4%; }
   .island-grid { grid-template-columns: 1fr 1fr; }
@@ -331,12 +329,12 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .hero { height: 92svh; min-height: 650px; max-height: 850px; }
   .hero-art { object-position: 62% center; }
   .hero-shade { background: linear-gradient(90deg, rgba(12, 22, 25, .72), rgba(12, 22, 25, .12)), linear-gradient(0deg, rgba(12, 22, 25, .88), transparent 75%); }
-  .hero-map-stack { top: 95px; right: 6%; width: min(54vw, 190px); }
+  .hero-art { object-position: 58% center; }
+  .hero-flag-position { top: 95px; right: 6%; }
   .hero-flags { gap: 5px; margin-bottom: 7px; }
   .hero-flag { gap: 4px; padding: 4px 5px; }
   .hero-flag img { width: 24px; height: 17px; }
   .hero-flag span { font-size: 6px; letter-spacing: .07em; }
-  .hero-map figcaption { padding: 7px 8px; font-size: 6px; }
   .hero-inner { padding: 0 6% 23px; }
   .hero-eyebrow { font-size: 8px; }
   .hero h1 { font-size: clamp(56px, 13.8vw, 82px); line-height: .88; letter-spacing: -.08em; }
@@ -358,6 +356,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .story-section { grid-template-columns: 1fr; gap: 48px; padding: 78px 8%; }
   .story-copy h2 { font-size: clamp(49px, 11vw, 70px); }
   .story-lede { margin-top: 24px; font-size: 14px; }
+  .story-flags { margin-top: 24px; }
   .story-aside { width: min(84vw, 350px); }
   .aside-note { right: 3%; font-size: 21px; }
   .community-section { padding: 78px 6%; }
@@ -386,6 +385,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .join-panel:after { right: -65%; }
   .footer { min-height: 120px; flex-wrap: wrap; padding: 23px 6%; }
   .footer > p { order: 1; width: 100%; font-size: 15px; }
+  .footer-flags { order: 2; width: 100%; justify-content: flex-start; }
+  .back-top { order: 3; }
   .footer .back-top { margin-left: auto; }
 }
 
