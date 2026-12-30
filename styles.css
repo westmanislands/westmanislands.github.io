@@ -276,14 +276,13 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .live-details .eyebrow { margin-bottom: 22px; color: var(--sea-deep); }
 .live-details h2 { max-width: 700px; font-size: clamp(44px, 6vw, 76px); }
 .live-details-copy { max-width: 650px; margin: 25px 0 28px; color: var(--ink-muted); font-size: 14px; line-height: 1.85; }
-.application-button:disabled { cursor: not-allowed; opacity: .62; transform: none; }
 .application-note { margin: 12px 0 0; color: var(--ink-muted); font-size: 11px; }
 .application-section { padding: 100px 8%; background: var(--paper-bright); color: var(--ink); }
 .application-inner { max-width: 760px; margin: 0 auto; }
 .application-section .eyebrow { margin-bottom: 20px; color: var(--sea-deep); }
 .application-section h1 { margin: 0; font: 400 clamp(44px, 6.5vw, 76px)/.98 "Instrument Serif", serif; letter-spacing: -.04em; }
 .application-intro { max-width: 570px; margin: 20px 0 0; color: var(--ink-muted); font-size: 13px; line-height: 1.8; }
-.application-preview-note { margin: 30px 0 0; padding: 16px 18px; border-left: 2px solid var(--sea-deep); background: var(--paper); color: var(--ink-muted); font-size: 12px; line-height: 1.7; }
+.application-delivery-note { margin: 30px 0 0; padding: 16px 18px; border-left: 2px solid var(--sea-deep); background: var(--paper); color: var(--ink-muted); font-size: 12px; line-height: 1.7; }
 .application-form { margin-top: 32px; border-top: 1px solid var(--line-dark); }
 .application-form fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
 .application-question { padding: 24px 0; border-bottom: 1px solid var(--line-dark); }
@@ -291,11 +290,9 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .application-question > label span, .application-question fieldset > legend span { display: block; margin-bottom: 5px; color: var(--sea-deep); font: 600 8px/1.4 "Space Grotesk", sans-serif; letter-spacing: .15em; text-transform: uppercase; }
 .application-question input[type="text"], .application-question textarea { width: 100%; padding: 13px 14px; border: 1px solid var(--line-dark); border-radius: 0; background: #fff; color: var(--ink); font: 13px/1.6 "DM Sans", sans-serif; }
 .application-question textarea { min-height: 112px; resize: vertical; }
-.application-question input:disabled, .application-question textarea:disabled { background: #eeeae1; color: var(--ink-muted); cursor: not-allowed; }
 .application-question .agree-label { display: inline-flex; align-items: center; gap: 10px; color: var(--ink-muted); font-size: 12px; line-height: 1.6; }
 .application-question input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--sea-deep); }
-.application-form fieldset:disabled { opacity: .78; }
-.application-submit:disabled { cursor: not-allowed; opacity: .58; transform: none; }
+.form-honeypot { display: none !important; }
 .application-submit-note { margin: 13px 0 0; color: var(--ink-muted); font-size: 11px; line-height: 1.65; }
 .footer { min-height: 95px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 5.2%; background: var(--night); }
 .footer > p { margin: 0; color: rgba(242, 240, 232, .48); font: italic 17px/1 "Instrument Serif", serif; }
