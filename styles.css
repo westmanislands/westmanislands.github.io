@@ -194,14 +194,26 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .island-card:before, .island-card:after { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; }
 .island-card:before { background: linear-gradient(180deg, rgba(0, 57, 147, .12), transparent 48%); }
 .island-card:after { z-index: 2; background: linear-gradient(180deg, rgba(0, 57, 147, .04) 15%, rgba(0, 57, 147, .88) 100%); }
+.island-card-trigger { position: absolute; z-index: 3; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: inherit; background: transparent; color: inherit; cursor: pointer; }
+.island-card-trigger:focus-visible { outline: 3px solid var(--westman-white); outline-offset: -8px; }
 .card-image { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
 .island-card:hover .card-image { transform: scale(1.04); }
-.card-number, .card-content, .card-mark { position: relative; z-index: 3; }
+.card-number, .card-content, .card-mark { position: relative; z-index: 4; pointer-events: none; }
 .card-number { font: 500 9px/1 "Space Grotesk", sans-serif; letter-spacing: .14em; color: rgba(255, 255, 255, .76); }
 .card-content .eyebrow { margin-bottom: 10px; color: var(--westman-white); font-size: 8px; }
 .card-content h3 { margin: 0 0 10px; font: 400 34px/1 "Instrument Serif", serif; }
 .card-content p:last-child { max-width: 310px; margin: 0; color: rgba(255, 255, 255, .9); font-size: 11px; line-height: 1.7; }
 .card-mark { position: absolute; top: 18px; right: 20px; color: rgba(255, 255, 255, .76); font-size: 21px; }
+.island-detail-dialog { width: min(880px, calc(100vw - 32px)); max-width: 880px; max-height: calc(100vh - 32px); padding: 0; overflow: hidden; border: 1px solid rgba(0, 57, 147, .15); border-radius: 24px; background: var(--westman-surface); color: var(--westman-blue); box-shadow: 0 28px 90px rgba(16, 27, 32, .35); }
+.island-detail-dialog[open] { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); animation: island-dialog-in .24s ease-out both; }
+.island-detail-dialog::backdrop { background: rgba(16, 27, 32, .76); backdrop-filter: blur(5px); }
+.island-detail-image { display: block; width: 100%; height: 100%; min-height: 340px; object-fit: cover; }
+.island-detail-copy { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 50px 38px; }
+.island-detail-eyebrow { margin: 0 0 18px; color: var(--westman-blue-mid); }
+.island-detail-copy h3 { margin: 0; font: 400 clamp(42px, 5vw, 62px)/.95 "Instrument Serif", serif; }
+.island-detail-description { margin: 22px 0 0; color: rgba(0, 57, 147, .82); font-size: 14px; line-height: 1.8; }
+.island-detail-close { position: absolute; top: 14px; right: 14px; display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid rgba(0, 57, 147, .16); border-radius: 50%; background: var(--westman-blue); color: var(--westman-white); font-size: 22px; cursor: pointer; }
+@keyframes island-dialog-in { from { opacity: 0; transform: translateY(12px) scale(.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
 .story-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 660px; align-items: center; gap: 9%; padding: 120px 12%; background: linear-gradient(180deg, var(--westman-surface) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
 .story-copy { max-width: 520px; }
@@ -453,6 +465,11 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .discover-town-section { padding: 78px 6%; }
   .discover-town-heading h2 { font-size: clamp(43px, 10.5vw, 62px); }
   .town-photo-grid { gap: 10px; }
+  .island-detail-dialog { width: calc(100vw - 24px); max-height: calc(100vh - 24px); border-radius: 18px; }
+  .island-detail-dialog[open] { grid-template-columns: 1fr; overflow-y: auto; }
+  .island-detail-image { height: auto; min-height: 0; aspect-ratio: 16 / 9; }
+  .island-detail-copy { min-height: 230px; padding: 38px 26px 28px; }
+  .island-detail-close { top: 10px; right: 10px; }
   .brands-heading { margin-bottom: 32px; }
   .brands-heading h2 { font-size: clamp(42px, 10.5vw, 62px); }
   .brand-card { grid-template-columns: 1fr; gap: 24px; padding: 14px; }
