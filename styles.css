@@ -272,6 +272,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .footer { min-height: 95px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 20px 5.2%; background: var(--night); }
 .footer > p { margin: 0; color: rgba(242, 240, 232, .48); font: italic 17px/1 "Instrument Serif", serif; }
 .footer .crest { width: 23px; font-size: 16px; }
+.footer .brand { gap: 9px; }
 .footer .brand-name { font-size: 8px; }
 .back-top { display: inline-flex; align-items: center; gap: 9px; }
 .back-top span { color: var(--sea); font-size: 14px; }
@@ -385,8 +386,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .join-panel:after { right: -65%; }
   .footer { min-height: 120px; flex-wrap: wrap; padding: 23px 6%; }
   .footer > p { order: 1; width: 100%; font-size: 15px; }
-  .footer-flags { order: 2; width: 100%; justify-content: flex-start; }
-  .back-top { order: 3; }
+  .back-top { order: 2; }
   .footer .back-top { margin-left: auto; }
 }
 
