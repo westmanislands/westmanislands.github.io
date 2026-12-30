@@ -13,10 +13,11 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=town-photo-spaces">
+    <link rel="stylesheet" href="styles.css?v=site-accessibility">
     <script src="script.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#top">Skip to content</a>
     <header class="topbar">
       <a class="brand" href="#top" aria-label="Westman Islands, back to top">
         <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
@@ -32,6 +33,7 @@
       <nav class="nav" id="site-navigation" aria-label="Main navigation">
         <a href="#islands">The islands</a>
         <a href="#brands">Brands</a>
+        <a href="#vestmannaeyjabaer">Vestmannaeyjabær</a>
         <a href="#story">Our story</a>
         <a href="#leadership">Leadership</a>
         <a href="#community">Community</a>
@@ -40,7 +42,7 @@
       </nav>
     </header>
 
-    <main id="top">
+    <main id="top" tabindex="-1">
       <section class="live-intro home-intro" aria-labelledby="home-intro-title">
         <div class="live-intro-stage">
           <img class="live-intro-art" src="assets/eldfell.jpg" alt="" width="1600" height="900" fetchpriority="high">
