@@ -371,8 +371,10 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .reveal { opacity: 1; transform: none; }
 .js-motion .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.16, 1, .3, 1); }
 .js-motion .reveal.is-visible { opacity: 1; transform: translateY(0); }
-.js-motion .home-intro ~ * .reveal :is(h2, h3, p, a, span) { filter: blur(7px); transition: filter .7s ease; }
-.js-motion .home-intro ~ * .reveal.is-visible :is(h2, h3, p, a, span) { filter: blur(0); }
+.js-motion .reveal :is(h2, h3, p, a) { filter: blur(9px); opacity: .72; transition: filter .85s cubic-bezier(.16, 1, .3, 1), opacity .7s ease; }
+.js-motion .reveal.is-visible :is(h2, h3, p, a) { filter: blur(0); opacity: 1; }
+.js-motion .reveal :is(h2, h3) { transition-delay: .04s; }
+.js-motion .reveal :is(p, a) { transition-delay: .14s; }
 .js-motion .island-card:nth-child(2), .js-motion .principle-card:nth-child(2) { transition-delay: .1s; }
 .js-motion .island-card:nth-child(3), .js-motion .principle-card:nth-child(3) { transition-delay: .2s; }
 
