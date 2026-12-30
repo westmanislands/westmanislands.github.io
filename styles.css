@@ -238,6 +238,15 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .brand-copy .eyebrow span { padding: 0 6px; color: var(--westman-blue-mid); }
 .brand-copy h3 { margin: 22px 0 0; font: 400 clamp(56px, 8vw, 92px)/.9 "Instrument Serif", serif; letter-spacing: -.04em; }
 
+.discover-town-section { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 48px; padding: 105px 9.2%; background: var(--westman-blue-pale); color: var(--westman-blue); }
+.discover-town-copy { max-width: 760px; }
+.discover-town-copy > .eyebrow { margin-bottom: 22px; color: var(--westman-blue-mid); }
+.discover-town-copy h2 { font-size: clamp(46px, 6vw, 76px); }
+.discover-town-copy h2 em { color: var(--westman-blue-mid); }
+.discover-town-copy > p:last-child { max-width: 560px; margin: 22px 0 0; color: rgba(0, 57, 147, .78); font-size: 13px; line-height: 1.8; }
+.discover-town-link { flex-shrink: 0; background: var(--westman-blue); color: var(--westman-white); }
+.discover-town-link:hover { background: var(--westman-blue-mid); color: var(--westman-white); }
+
 .leadership-section { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 8%; padding: 110px 12%; background: var(--westman-blue-soft); color: var(--westman-blue); }
 .leadership-copy > .eyebrow { margin-bottom: 22px; color: var(--westman-blue-mid); }
 .leadership-copy h2 { font-size: clamp(46px, 5.2vw, 72px); }
@@ -382,6 +391,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .story-section { gap: 4%; padding: 90px 8%; }
   .community-section { padding: 96px 7%; }
   .brands-section { padding: 96px 7%; }
+  .discover-town-section { gap: 28px; padding: 82px 7%; }
+  .discover-town-link { white-space: nowrap; }
   .brands-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
   .brands-heading .section-intro { max-width: 385px; }
   .leadership-section { grid-template-columns: 1fr; gap: 35px; padding: 96px 8%; }
@@ -433,6 +444,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .principle-card h3 { margin-top: 31px; }
   .principle-icon { top: 16px; }
   .brands-section { padding: 78px 6%; }
+  .discover-town-section { grid-template-columns: 1fr; gap: 25px; padding: 78px 6%; }
+  .discover-town-copy h2 { font-size: clamp(43px, 10.5vw, 62px); }
   .brands-heading { margin-bottom: 32px; }
   .brands-heading h2 { font-size: clamp(42px, 10.5vw, 62px); }
   .brand-card { grid-template-columns: 1fr; gap: 24px; padding: 14px; }
