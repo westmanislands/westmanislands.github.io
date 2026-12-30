@@ -10,7 +10,8 @@
   --clay: #bc795e;
   --westman-blue: #003993;
   --westman-blue-mid: #4b6e91;
-  --westman-blue-soft: #e8eff7;
+  --westman-blue-soft: #e2e9f1;
+  --westman-surface: #f3f5f7;
   --westman-blue-pale: #f4f7fb;
   --westman-white: #ffffff;
   --muted: rgba(242, 240, 232, .65);
@@ -169,7 +170,7 @@ button { font: inherit; }
 .index-line { width: 44px; height: 1px; background: rgba(242, 240, 232, .42); }
 
 .section { padding: 125px 9.2%; }
-.islands-section { background: linear-gradient(180deg, var(--night) 0, var(--westman-white) 72px, var(--westman-white) 100%); color: var(--westman-blue); }
+.islands-section { background: linear-gradient(180deg, var(--night) 0, var(--westman-surface) 72px, var(--westman-surface) 100%); color: var(--westman-blue); }
 .section-heading { display: grid; grid-template-columns: 1fr minmax(260px, 400px); column-gap: 8%; align-items: end; margin-bottom: 56px; }
 .dark-eyebrow { grid-column: 1 / -1; margin-bottom: 23px; color: var(--westman-blue-mid); }
 h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif; letter-spacing: -.075em; }
@@ -202,7 +203,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .card-content p:last-child { max-width: 310px; margin: 0; color: rgba(255, 255, 255, .9); font-size: 11px; line-height: 1.7; }
 .card-mark { position: absolute; top: 18px; right: 20px; color: rgba(255, 255, 255, .76); font-size: 21px; }
 
-.story-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 660px; align-items: center; gap: 9%; padding: 120px 12%; background: linear-gradient(180deg, var(--westman-white) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
+.story-section { display: grid; grid-template-columns: 1fr 1fr; min-height: 660px; align-items: center; gap: 9%; padding: 120px 12%; background: linear-gradient(180deg, var(--westman-surface) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
 .story-copy { max-width: 520px; }
 .story-copy > .eyebrow { margin-bottom: 23px; color: var(--westman-blue-mid); }
 .story-copy h2 { font-size: clamp(48px, 6.2vw, 78px); }
@@ -215,7 +216,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .story-flag { display: block; width: 100%; height: auto; border: 1px solid rgba(0, 57, 147, .16); border-radius: 24px; box-shadow: 0 20px 54px rgba(0, 57, 147, .12); }
 .aside-note { align-self: flex-end; margin: 0; color: var(--westman-blue-mid); font: italic 24px/1.15 "Instrument Serif", serif; }
 
-.community-section { padding: 120px 9.2%; background: linear-gradient(180deg, var(--westman-white) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
+.community-section { padding: 120px 9.2%; background: linear-gradient(180deg, var(--westman-surface) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
 .community-heading { display: flex; align-items: end; justify-content: space-between; gap: 50px; margin-bottom: 55px; }
 .community-heading .eyebrow { margin-bottom: 23px; color: var(--westman-blue-mid); }
 .community-heading .section-intro { max-width: 335px; margin-bottom: 5px; }
@@ -227,7 +228,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .principle-card h3 { margin: 42px 0 9px; font: 400 26px/1.1 "Instrument Serif", serif; }
 .principle-card p { max-width: 270px; margin: 0; color: var(--ink-muted); font-size: 11px; line-height: 1.8; }
 
-.brands-section { padding: 120px 9.2%; background: linear-gradient(180deg, var(--westman-white) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
+.brands-section { padding: 120px 9.2%; background: linear-gradient(180deg, var(--westman-surface) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
 .brands-heading { display: flex; align-items: end; justify-content: space-between; gap: 48px; margin-bottom: 48px; }
 .brands-heading .eyebrow { margin-bottom: 22px; color: var(--westman-blue-mid); }
 .brands-heading h2 { font-size: clamp(43px, 5.6vw, 76px); }
@@ -241,7 +242,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .brand-copy .eyebrow span { padding: 0 6px; color: var(--westman-blue-mid); }
 .brand-copy h3 { margin: 22px 0 0; font: 400 clamp(56px, 8vw, 92px)/.9 "Instrument Serif", serif; letter-spacing: -.04em; }
 
-.discover-town-section { padding: 105px 5.2%; background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-white) 72px, var(--westman-white) 100%); color: var(--westman-blue); }
+.discover-town-section { padding: 105px 5.2%; background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-surface) 72px, var(--westman-surface) 100%); color: var(--westman-blue); }
 .discover-town-heading { max-width: 760px; margin-bottom: 46px; }
 .discover-town-heading > .eyebrow { margin-bottom: 22px; color: var(--westman-blue-mid); }
 .discover-town-heading h2 { font-size: clamp(46px, 6vw, 76px); }
@@ -251,7 +252,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .town-photo-placeholder:before { position: absolute; inset: 14px; border: 1px solid rgba(0, 57, 147, .08); border-radius: 14px; content: ""; pointer-events: none; }
 .town-photo-placeholder-label { padding: 8px 12px; border-radius: 999px; background: rgba(255, 255, 255, .82); font: 600 8px/1 "Space Grotesk", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 
-.leadership-section { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 8%; padding: 110px 12%; background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-white) 72px, var(--westman-white) 100%); color: var(--westman-blue); }
+.leadership-section { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 8%; padding: 110px 12%; background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-surface) 72px, var(--westman-surface) 100%); color: var(--westman-blue); }
 .leadership-copy > .eyebrow { margin-bottom: 22px; color: var(--westman-blue-mid); }
 .leadership-copy h2 { font-size: clamp(46px, 5.2vw, 72px); }
 .leadership-copy h2 em { color: var(--westman-blue-mid); }
@@ -263,7 +264,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .governor-details h3 { margin: 18px 0 8px; font: 400 clamp(34px, 4vw, 54px)/1 "Instrument Serif", serif; }
 .governor-handle { margin: 0; color: var(--muted); font-size: 11px; }
 
-.join-section { padding: 80px 5.2% 90px; background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-white) 72px, var(--westman-white) 100%); }
+.join-section { padding: 80px 5.2% 90px; background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-surface) 72px, var(--westman-surface) 100%); }
 .join-panel {
   position: relative;
   min-height: 390px;
@@ -325,9 +326,9 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .live-bottom-bar .live-bottom-primary span { color: var(--sea-deep); }
 .live-bottom-bar.is-hidden { visibility: hidden; opacity: 0; pointer-events: none; transform: translateY(14px); }
 .live-category { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); align-items: center; gap: 8%; min-height: 650px; padding: 110px 9.2%; }
-.live-category-light { background: linear-gradient(180deg, var(--night) 0, var(--westman-white) 72px, var(--westman-white) 100%); color: var(--westman-blue); }
-.live-category-dark { background: linear-gradient(180deg, var(--westman-white) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
-.live-application-category { background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-white) 72px, var(--westman-white) 100%); color: var(--westman-blue); }
+.live-category-light { background: linear-gradient(180deg, var(--night) 0, var(--westman-surface) 72px, var(--westman-surface) 100%); color: var(--westman-blue); }
+.live-category-dark { background: linear-gradient(180deg, var(--westman-surface) 0, var(--westman-blue-soft) 72px, var(--westman-blue-soft) 100%); color: var(--westman-blue); }
+.live-application-category { background: linear-gradient(180deg, var(--westman-blue-soft) 0, var(--westman-surface) 72px, var(--westman-surface) 100%); color: var(--westman-blue); }
 .live-category-copy { max-width: 570px; }
 .live-category-copy .eyebrow { margin-bottom: 22px; color: var(--westman-blue-mid); }
 .live-category-copy h2 { font-size: clamp(48px, 6.2vw, 78px); }
