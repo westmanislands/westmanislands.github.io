@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b20">
+    <meta
+      name="description"
+      content="Discover what it could be like to make a home in the Westman Islands."
+    >
+    <title>Live on the Westman Islands</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 48'%3E%3Cpath d='M20 2 37 8v20L20 46 3 28V8z' fill='none' stroke='%23b8d5cf' stroke-width='2'/%3E%3Cpath d='m10 29 7-13 4 8 4-6 6 11z' fill='%23b8d5cf'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html#top" aria-label="Westman Islands, home">
+        <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
+          <img src="assets/iceland-flag.png" alt="Iceland flag" width="32" height="23">
+          <img src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="32" height="23">
+        </span>
+        <span class="brand-name">Westman Islands</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="site-navigation" aria-label="Main navigation">
+        <a href="index.html#islands">The islands</a>
+        <a href="index.html#brands">Brands</a>
+        <a href="index.html#story">Our story</a>
+        <a href="index.html#leadership">Leadership</a>
+        <a href="index.html#community">Community</a>
+        <a class="nav-cta" href="https://discord.gg/3nk9cgcwuW" target="_blank" rel="noopener noreferrer">Find your place <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero live-hero" aria-labelledby="live-title">
+        <img class="hero-art" src="assets/eldfell.jpg" alt="Eldfell rising above Heimaey in the Westman Islands" width="1600" height="900" fetchpriority="high">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <p class="eyebrow hero-eyebrow">Make a home <span>·</span> Westman Islands</p>
+          <h1 id="live-title">Live on the<em>Westman Islands.</em></h1>
+          <div class="hero-bottom">
+            <p class="hero-copy">A close-knit island community, dramatic volcanic landscapes and the open sea—could this be the place for your next chapter?</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#island-life">Discover island life <span aria-hidden="true">↓</span></a>
+              <a class="text-link" href="index.html">Explore the website <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="live-details" id="island-life" aria-labelledby="island-life-title">
+        <div class="live-details-inner">
+          <p class="eyebrow">A place to call home</p>
+          <h2 id="island-life-title">Make space for your next chapter.</h2>
+          <p class="live-details-copy">Life in the Westman Islands is shaped by the sea, the volcanic landscape and the people who make this community home. If you’re thinking about joining us, start your application below.</p>
+          <button class="button button-light application-button" type="button" disabled aria-describedby="application-note">Live on the Westman Islands <span aria-hidden="true">↗</span></button>
+          <p class="application-note" id="application-note">The application form will be linked here soon.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="index.html#top" aria-label="Westman Islands, home">
+        <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
+          <img src="assets/iceland-flag.png" alt="Iceland flag" width="32" height="23">
+          <img src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="32" height="23">
+        </span>
+        <span class="brand-name">Westman Islands</span>
+      </a>
+      <p>Born of fire. Rooted in the sea.</p>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
