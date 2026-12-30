@@ -6,6 +6,25 @@ function updateHeader() {
   header.classList.toggle("solid", window.scrollY > 20);
 }
 
+const liveIntro = document.querySelector(".live-intro");
+const liveScrollMark = document.querySelector(".live-scroll-mark");
+const liveBottomBar = document.querySelector(".live-bottom-bar");
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+function updateLiveExperience() {
+  if (!liveIntro || !liveScrollMark || !liveBottomBar) return;
+
+  const progress = Math.min(1, Math.max(0, -liveIntro.getBoundingClientRect().top / liveIntro.offsetHeight));
+  const scale = prefersReducedMotion ? 1 : 1 + progress * 1.45;
+  const opacity = prefersReducedMotion
+    ? (progress < 1 ? 1 : 0)
+    : (progress < 0.74 ? 1 : Math.max(0, 1 - (progress - 0.74) / 0.26));
+
+  liveScrollMark.style.setProperty("--intro-scale", scale.toFixed(3));
+  liveScrollMark.style.opacity = opacity.toFixed(3);
+  liveBottomBar.classList.toggle("is-hidden", window.scrollY > 36);
+}
+
 function setMenuOpen(isOpen) {
   menuToggle.setAttribute("aria-expanded", String(isOpen));
   menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
@@ -25,8 +44,20 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") setMenuOpen(false);
 });
 
-window.addEventListener("scroll", updateHeader, { passive: true });
+let scrollFrame = 0;
+function updateOnScroll() {
+  if (scrollFrame) return;
+  scrollFrame = window.requestAnimationFrame(() => {
+    updateHeader();
+    updateLiveExperience();
+    scrollFrame = 0;
+  });
+}
+
+window.addEventListener("scroll", updateOnScroll, { passive: true });
+window.addEventListener("resize", updateLiveExperience);
 updateHeader();
+updateLiveExperience();
 
 if ("IntersectionObserver" in window) {
   document.documentElement.classList.add("js-motion");

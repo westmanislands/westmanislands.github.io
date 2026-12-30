@@ -35,35 +35,65 @@
         <a href="index.html#story">Our story</a>
         <a href="index.html#leadership">Leadership</a>
         <a href="index.html#community">Community</a>
+        <a href="live.html" aria-current="page">Live here</a>
         <a class="nav-cta" href="https://discord.gg/3nk9cgcwuW" target="_blank" rel="noopener noreferrer">Find your place <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
     <main id="top">
-      <section class="hero live-hero" aria-labelledby="live-title">
-        <img class="hero-art" src="assets/eldfell.jpg" alt="Eldfell rising above Heimaey in the Westman Islands" width="1600" height="900" fetchpriority="high">
-        <div class="hero-shade" aria-hidden="true"></div>
-        <div class="hero-inner">
-          <p class="eyebrow hero-eyebrow">Make a home <span>·</span> Westman Islands</p>
-          <h1 id="live-title">Live on the<em>Westman Islands.</em></h1>
-          <div class="hero-bottom">
-            <p class="hero-copy">A close-knit island community, dramatic volcanic landscapes and the open sea—could this be the place for your next chapter?</p>
-            <div class="hero-actions">
-              <a class="button button-light" href="#island-life">Discover island life <span aria-hidden="true">↓</span></a>
-              <a class="text-link" href="index.html">Explore the website <span aria-hidden="true">↗</span></a>
-            </div>
+      <section class="live-intro" aria-labelledby="live-title">
+        <div class="live-intro-stage">
+          <img class="live-intro-art" src="assets/eldfell.jpg" alt="" width="1600" height="900" fetchpriority="high">
+          <div class="live-intro-shade" aria-hidden="true"></div>
+          <div class="live-scroll-mark">
+            <img class="live-intro-flag" src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="640" height="427">
+            <h1 id="live-title">Westman Islands</h1>
           </div>
+          <p class="live-scroll-hint">Scroll to explore <span aria-hidden="true">↓</span></p>
         </div>
       </section>
 
-      <section class="live-details" id="island-life" aria-labelledby="island-life-title">
-        <div class="live-details-inner">
-          <p class="eyebrow">A place to call home</p>
-          <h2 id="island-life-title">Make space for your next chapter.</h2>
-          <p class="live-details-copy">Life in the Westman Islands is shaped by the sea, the volcanic landscape and the people who make this community home. If you’re thinking about joining us, start your application below.</p>
-          <a class="button button-light" href="apply.html">Live on the Westman Islands <span aria-hidden="true">↗</span></a>
-          <p class="application-note">See the application questions. Submissions aren’t open yet.</p>
+      <nav class="live-bottom-bar" aria-label="Live page shortcuts">
+        <a class="live-bottom-primary" href="#island-life">Discover island life <span aria-hidden="true">↓</span></a>
+        <a href="index.html">Explore the website <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <section class="live-category live-category-light" id="island-life" aria-labelledby="island-life-title">
+        <div class="live-category-copy">
+          <p class="eyebrow">01 / Island life</p>
+          <h2 id="island-life-title">A home shaped by <em>fire and sea.</em></h2>
+          <p>Make a life in a remarkable island community, surrounded by volcanic landscapes and the open Atlantic. The Westman Islands are a place to build something together and find your own place in the story.</p>
         </div>
+        <figure class="live-category-image">
+          <img src="assets/eldfell.jpg" alt="Eldfell's volcanic slopes on Heimaey" width="1600" height="900" loading="lazy">
+          <figcaption>Eldfell, Heimaey</figcaption>
+        </figure>
+      </section>
+
+      <section class="live-category live-category-dark" id="community-life" aria-labelledby="community-life-title">
+        <figure class="live-category-image">
+          <img src="assets/heimaey.jpg" alt="Heimaey, the inhabited heart of the Westman Islands" width="1600" height="900" loading="lazy">
+          <figcaption>Heimaey, the heart of the islands</figcaption>
+        </figure>
+        <div class="live-category-copy">
+          <p class="eyebrow">02 / Community</p>
+          <h2 id="community-life-title">Small islands.<br><em>A place to belong.</em></h2>
+          <p>Be part of a welcoming community where people help each other, share ideas and care for the place they call home.</p>
+          <a class="text-link live-category-link" href="index.html#community">Meet the community <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="live-category live-category-light live-application-category" id="application" aria-labelledby="application-title">
+        <div class="live-category-copy">
+          <p class="eyebrow">03 / Your next chapter</p>
+          <h2 id="application-title">Ready to make it <em>your home?</em></h2>
+          <p>Tell us who you are and how you’d like to be part of the Westman Islands community.</p>
+          <a class="button button-light" href="apply.html">Start your application <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="live-category-image">
+          <img src="assets/open-sea.jpg" alt="Open sea around the Westman Islands" width="1600" height="900" loading="lazy">
+          <figcaption>A new horizon</figcaption>
+        </figure>
       </section>
     </main>
 
