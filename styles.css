@@ -331,6 +331,7 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .live-category-image img { display: block; width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
 .live-category-image figcaption { position: absolute; right: 14px; bottom: 14px; left: 14px; width: fit-content; max-width: calc(100% - 28px); padding: 11px 15px; border: 1px solid rgba(255, 255, 255, .25); border-radius: 999px; background: rgba(16, 27, 32, .76); color: var(--paper-bright); font: 600 8px/1.3 "Space Grotesk", sans-serif; letter-spacing: .12em; text-transform: uppercase; }
 .live-category-link { display: inline-flex; margin-top: 28px; color: var(--westman-blue); }
+.live-category-link span { color: var(--westman-blue-mid); }
 .live-application-category .live-category-copy > p:not(.eyebrow) { margin-bottom: 28px; }
 .live-application-category .live-category-image { aspect-ratio: 4 / 3; }
 .live-application-category .button-light { background: var(--westman-blue); color: var(--westman-white); }
