@@ -41,7 +41,24 @@
     </header>
 
     <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="live-intro home-intro" aria-labelledby="home-intro-title">
+        <div class="live-intro-stage">
+          <img class="live-intro-art" src="assets/eldfell.jpg" alt="" width="1600" height="900" fetchpriority="high">
+          <div class="live-intro-shade" aria-hidden="true"></div>
+          <div class="live-scroll-mark">
+            <p class="live-intro-eyebrow">A northern community <span>·</span> North Atlantic</p>
+            <img class="live-intro-flag" src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="640" height="427">
+            <h1 id="home-intro-title">Westman Islands</h1>
+          </div>
+          <p class="live-scroll-hint">Scroll to explore <span aria-hidden="true">↓</span></p>
+        </div>
+      </section>
+      <nav class="live-bottom-bar" aria-label="Homepage shortcuts">
+        <a class="live-bottom-primary" href="#islands">Discover island life <span aria-hidden="true">↓</span></a>
+        <a href="#welcome">Explore the website <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <section class="hero" id="welcome" aria-labelledby="hero-title">
         <img class="hero-art" src="assets/westman-islands-map.png" alt="Map showing the Westman Islands in the North Atlantic" width="1843" height="1117" fetchpriority="high">
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="hero-inner">
