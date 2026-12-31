@@ -299,13 +299,14 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
 .spotlight-photo-icon { color: rgba(255, 255, 255, .9); font: 96px/1 "Instrument Serif", serif; }
 .spotlight-photo-slot figcaption { position: absolute; right: 18px; bottom: 18px; left: 18px; color: rgba(255, 255, 255, .84); font: 500 9px/1.4 "Space Grotesk", sans-serif; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
 .spotlight-photo-slot figcaption span { padding: 0 6px; color: rgba(255, 255, 255, .52); }
-.spotlight-copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .7fr) auto; align-items: center; gap: 24px; padding: 4px 4px 0; color: var(--westman-blue); }
-.spotlight-copy > .eyebrow { margin: 0 0 18px; color: var(--westman-blue-mid); }
+.spotlight-copy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, .85fr) auto; align-items: center; gap: 24px; padding: 4px 4px 0; color: var(--westman-blue); }
+.spotlight-title > .eyebrow { margin: 0 0 18px; color: var(--westman-blue-mid); }
 .spotlight-copy h3 { margin: 0; font: 400 clamp(38px, 4.5vw, 56px)/.95 "Instrument Serif", serif; }
 .spotlight-copy h3 em { color: var(--westman-blue-mid); }
-.spotlight-copy > p:not(.eyebrow) { margin: 0; color: rgba(0, 57, 147, .82); font-size: 12px; line-height: 1.8; }
-.spotlight-copy .text-link { color: var(--westman-blue); }
-.spotlight-copy .text-link span { color: var(--westman-blue-mid); }
+.spotlight-copy > p { margin: 0; color: rgba(0, 57, 147, .82); font-size: 12px; line-height: 1.8; }
+.spotlight-copy .spotlight-share-button { display: inline-flex; min-height: 52px; grid-column: 3; align-items: center; justify-self: end; gap: 14px; padding: 0 24px; border: 1px solid rgba(255, 255, 255, .2); border-radius: 999px; background: var(--westman-blue); color: var(--westman-white); box-shadow: 0 8px 22px rgba(0, 57, 147, .2); font: 700 10px/1 "Space Grotesk", sans-serif; letter-spacing: .11em; transition: transform .2s, background .2s, box-shadow .2s; }
+.spotlight-copy .spotlight-share-button:hover { transform: translateY(-2px); background: #0b4cab; box-shadow: 0 12px 28px rgba(0, 57, 147, .28); }
+.spotlight-copy .spotlight-share-button span { color: rgba(255, 255, 255, .85); font-size: 16px; }
 .town-photo-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); width: 100%; margin: 0 auto; gap: 18px; }
 .town-photo-placeholder { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; overflow: hidden; border: 1px dashed rgba(0, 57, 147, .24); border-radius: 22px; background: linear-gradient(135deg, rgba(0, 57, 147, .04), rgba(0, 57, 147, .09)); color: var(--westman-blue-mid); }
 .town-photo-placeholder:before { position: absolute; inset: 14px; border: 1px solid rgba(0, 57, 147, .08); border-radius: 14px; content: ""; pointer-events: none; }
@@ -511,8 +512,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .map-explorer-heading { margin-bottom: 34px; }
   .map-explorer-layout { grid-template-columns: 1fr; }
   .map-location-card { min-height: 0; }
-  .spotlight-copy { grid-template-columns: 1fr 1fr; }
-  .spotlight-copy .text-link { grid-column: 2; }
+  .spotlight-copy { grid-template-columns: minmax(0, 1fr) minmax(260px, .8fr); }
+  .spotlight-copy .spotlight-share-button { grid-column: 2; justify-self: start; }
   .town-photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .brands-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
   .brands-heading .section-intro { max-width: 385px; }
@@ -579,8 +580,8 @@ h2 { margin: 0; font: 400 clamp(48px, 7vw, 88px)/.92 "Space Grotesk", sans-serif
   .spotlight-photo-icon { font-size: 76px; }
   .spotlight-photo-slot figcaption { right: 12px; bottom: 14px; left: 12px; font-size: 7px; }
   .spotlight-copy { grid-template-columns: 1fr; gap: 14px; }
-  .spotlight-copy > .eyebrow { margin: 0; }
-  .spotlight-copy .text-link { grid-column: auto; }
+  .spotlight-title > .eyebrow { margin: 0 0 12px; }
+  .spotlight-copy .spotlight-share-button { grid-column: auto; }
   .spotlight-copy h3 { font-size: clamp(42px, 11vw, 56px); }
   .town-photo-grid { gap: 10px; }
   .island-detail-dialog { width: calc(100vw - 24px); max-height: calc(100vh - 24px); border-radius: 18px; }
