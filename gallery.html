@@ -10,8 +10,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=real-island-photography">
-    <script src="script.js?v=photo-gallery" defer></script>
+    <link rel="stylesheet" href="styles.css?v=community-spotlight-map-zoom">
+    <script src="script.js?v=community-spotlight-map-zoom" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#top">Skip to content</a>
@@ -31,9 +31,7 @@
         <a href="index.html#islands">The islands</a>
         <a href="index.html#brands">Brands</a>
         <a href="index.html#vestmannaeyjabaer">Vestmannaeyjabær</a>
-        <a href="gallery.html" aria-current="page">Photo Gallery</a>
-        <a href="guide.html">Guide for newcomers</a>
-        <a href="index.html#story">Our story</a>
+        <a href="map.html">Explore the map</a>
         <a href="index.html#leadership">Leadership</a>
         <a href="index.html#community">Community</a>
         <a href="live.html">Live here</a>
@@ -58,7 +56,7 @@
 
       <nav class="live-bottom-bar" aria-label="Photo gallery shortcuts">
         <a class="live-bottom-primary" href="#minecraft-photography">Explore the gallery <span aria-hidden="true">↓</span></a>
-        <a href="index.html#islands">Explore the islands <span aria-hidden="true">↗</span></a>
+        <a href="#community-spotlight">Community spotlight <span aria-hidden="true">↓</span></a>
       </nav>
 
       <section class="discover-town-section" id="minecraft-photography" aria-labelledby="minecraft-gallery-title">
@@ -86,9 +84,29 @@
         </div>
       </section>
 
+      <section class="discover-town-section spotlight-section" id="community-spotlight" aria-labelledby="community-spotlight-title">
+        <div class="discover-town-heading reveal">
+          <p class="eyebrow">02 / Community spotlight</p>
+          <h2 id="community-spotlight-title">Built by the <em>community.</em></h2>
+          <p class="section-intro">A place to celebrate the people and creations that make our Minecraft islands feel like home.</p>
+        </div>
+        <div class="spotlight-feature reveal">
+          <figure class="spotlight-photo-slot" aria-label="One large photo slot for the community build spotlight">
+            <span class="spotlight-photo-icon" aria-hidden="true">✳</span>
+            <figcaption>One large photo spot <span>·</span> First feature coming soon</figcaption>
+          </figure>
+          <div class="spotlight-copy">
+            <p class="eyebrow">The first feature is on its way</p>
+            <h3>Your build<br>could be <em>next.</em></h3>
+            <p>We’ll feature a community build here, with a screenshot and the story behind it. Have one to share? Show us in the community Discord.</p>
+            <a class="text-link" href="https://discord.gg/3nk9cgcwuW" target="_blank" rel="noopener noreferrer">Share your build <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
       <section class="discover-town-section" id="gallery" aria-labelledby="gallery-title">
         <div class="discover-town-heading reveal">
-          <p class="eyebrow">02 / Photo gallery</p>
+          <p class="eyebrow">03 / Photo gallery</p>
           <h2 id="gallery-title">Real island <em>photography.</em></h2>
           <p class="section-intro">Explore Heimaey and its surrounding islands through volcanic landscapes, harbour scenes and the history of the Westman Islands. Every sourced image includes its photographer and license.</p>
         </div>
@@ -170,6 +188,11 @@
         <span class="brand-name">Westman Islands</span>
       </a>
       <p>Born of fire. Rooted in the sea.</p>
+      <nav class="footer-nav" aria-label="More pages">
+        <a href="gallery.html" aria-current="page">Photo Gallery</a>
+        <a href="guide.html">Guide for newcomers</a>
+        <a href="index.html#story">Our story</a>
+      </nav>
       <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
   </body>

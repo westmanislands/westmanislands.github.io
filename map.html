@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b20">
+    <meta name="description" content="Explore Heimaey, Eldfell, Surtsey and the surrounding sea on the Westman Islands interactive map.">
+    <title>Explore the map — Westman Islands</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 48'%3E%3Cpath d='M20 2 37 8v20L20 46 3 28V8z' fill='none' stroke='%23b8d5cf' stroke-width='2'/%3E%3Cpath d='m10 29 7-13 4 8 4-6 6 11z' fill='%23b8d5cf'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=community-spotlight-map-zoom">
+    <script src="script.js?v=community-spotlight-map-zoom" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header class="topbar">
+      <a class="brand" href="index.html#top" aria-label="Westman Islands, back to top">
+        <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
+          <img src="assets/iceland-flag.png" alt="Iceland flag" width="32" height="23">
+          <img src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="32" height="23">
+        </span>
+        <span class="brand-name">Westman Islands</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="site-navigation" aria-label="Main navigation">
+        <a href="index.html#islands">The islands</a>
+        <a href="index.html#brands">Brands</a>
+        <a href="index.html#vestmannaeyjabaer">Vestmannaeyjabær</a>
+        <a href="map.html" aria-current="page">Explore the map</a>
+        <a href="index.html#leadership">Leadership</a>
+        <a href="index.html#community">Community</a>
+        <a href="live.html">Live here</a>
+        <a class="nav-cta" href="https://discord.gg/3nk9cgcwuW" target="_blank" rel="noopener noreferrer">Find your place <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="top" tabindex="-1">
+      <section class="live-intro gallery-intro" aria-labelledby="map-page-title">
+        <div class="live-intro-stage">
+          <img class="live-intro-art" src="assets/eldfell.jpg" alt="" width="1600" height="900" fetchpriority="high">
+          <div class="live-intro-shade" aria-hidden="true"></div>
+          <p class="gallery-intro-title">Explore the map</p>
+          <div class="live-scroll-mark">
+            <p class="live-intro-eyebrow">A northern community <span>·</span> North Atlantic</p>
+            <img class="live-intro-flag" src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="640" height="427">
+            <h1 id="map-page-title">Westman Islands</h1>
+          </div>
+          <p class="live-scroll-hint">Choose a place to explore <span aria-hidden="true">↓</span></p>
+        </div>
+      </section>
+
+      <nav class="live-bottom-bar" aria-label="Island map shortcuts">
+        <a class="live-bottom-primary" href="#map-explorer">Explore the map <span aria-hidden="true">↓</span></a>
+        <a href="index.html#islands">Explore the islands <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <section class="map-explorer-section map-explorer" id="map-explorer" aria-labelledby="map-explorer-title">
+        <div class="map-explorer-heading reveal">
+          <p class="eyebrow">01 / Interactive map</p>
+          <h2 id="map-explorer-title">Choose a place<br><em>to explore.</em></h2>
+          <p class="map-explorer-help">Use the controls or mouse wheel to zoom. Drag the map to move around when zoomed in.</p>
+        </div>
+        <div class="map-explorer-layout">
+          <div class="map-canvas reveal" role="group" aria-label="Interactive map">
+            <div class="map-controls" role="group" aria-label="Map zoom controls">
+              <button class="map-zoom-button" type="button" data-map-zoom-out aria-label="Zoom out" disabled>−</button>
+              <output class="map-zoom-level" data-map-zoom-level aria-live="polite">100%</output>
+              <button class="map-zoom-button" type="button" data-map-zoom-in aria-label="Zoom in">+</button>
+              <button class="map-zoom-reset" type="button" data-map-zoom-reset disabled>Reset</button>
+            </div>
+            <div class="map-viewport">
+              <div class="map-layer" data-map-layer>
+                <img src="assets/westman-islands-map.png" alt="Illustrated map of the Westman Islands and surrounding Atlantic ocean">
+                <div class="map-markers" role="group" aria-label="Choose a location on the map">
+                  <button class="map-marker is-active" type="button" style="--marker-x: 60%; --marker-y: 37%" data-map-location="heimaey" aria-label="Explore Heimaey" aria-controls="map-location-details" aria-pressed="true">
+                    <span class="map-marker-index" aria-hidden="true">01</span><span>Heimaey</span>
+                  </button>
+                  <button class="map-marker" type="button" style="--marker-x: 61%; --marker-y: 42%" data-map-location="eldfell" aria-label="Explore Eldfell" aria-controls="map-location-details" aria-pressed="false">
+                    <span class="map-marker-index" aria-hidden="true">02</span><span>Eldfell</span>
+                  </button>
+                  <button class="map-marker" type="button" style="--marker-x: 22%; --marker-y: 92%" data-map-location="surtsey" aria-label="Explore Surtsey" aria-controls="map-location-details" aria-pressed="false">
+                    <span class="map-marker-index" aria-hidden="true">03</span><span>Surtsey</span>
+                  </button>
+                  <button class="map-marker" type="button" style="--marker-x: 82%; --marker-y: 66%" data-map-location="sea" aria-label="Explore the open sea" aria-controls="map-location-details" aria-pressed="false">
+                    <span class="map-marker-index" aria-hidden="true">04</span><span>Open sea</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <article class="map-location-card reveal" id="map-location-details" aria-live="polite" aria-atomic="true">
+            <p class="eyebrow" id="map-detail-eyebrow">01 / The inhabited island</p>
+            <h3 id="map-detail-title">Heimaey</h3>
+            <p id="map-detail-description">Heimaey is the largest and only inhabited island in the Westman archipelago. Vestmannaeyjabær sits along its harbour, framed by volcanic hills and a rugged coastline.</p>
+            <a class="text-link" id="map-detail-link" href="index.html#islands">Explore the islands <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="index.html#top">
+        <span class="topbar-flags" role="group" aria-label="Iceland flag followed by Westman Islands flag">
+          <img src="assets/iceland-flag.png" alt="Iceland flag" width="32" height="23">
+          <img src="assets/westman-islands-flag.png" alt="Westman Islands flag" width="32" height="23">
+        </span>
+        <span class="brand-name">Westman Islands</span>
+      </a>
+      <p>Born of fire. Rooted in the sea.</p>
+      <nav class="footer-nav" aria-label="More pages">
+        <a href="gallery.html">Photo Gallery</a>
+        <a href="guide.html">Guide for newcomers</a>
+        <a href="index.html#story">Our story</a>
+      </nav>
+      <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
