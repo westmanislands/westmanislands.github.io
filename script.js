@@ -126,6 +126,21 @@ if (islandDialog) {
   });
 }
 
+const governorProfileDialog = document.querySelector("#governor-profile-dialog");
+if (governorProfileDialog) {
+  document.querySelector("[data-governor-profile]").addEventListener("click", () => {
+    governorProfileDialog.showModal();
+  });
+
+  governorProfileDialog.querySelector(".governor-profile-close").addEventListener("click", () => {
+    governorProfileDialog.close();
+  });
+
+  governorProfileDialog.addEventListener("click", (event) => {
+    if (event.target === governorProfileDialog) governorProfileDialog.close();
+  });
+}
+
 const mapExplorer = document.querySelector(".map-explorer");
 if (mapExplorer) {
   const mapCanvas = mapExplorer.querySelector(".map-canvas");
