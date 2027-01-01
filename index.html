@@ -13,8 +13,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=governor-profile">
-    <script src="script.js?v=governor-profile-scroll-position" defer></script>
+    <link rel="stylesheet" href="styles.css?v=governor-profile-expandable">
+    <script src="script.js?v=governor-profile-expandable" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#top">Skip to content</a>
@@ -216,28 +216,19 @@
           <h2 id="leadership-title">Guiding the islands<br>with <em>purpose.</em></h2>
           <p>Leadership rooted in the community and focused on the future of Westman Islands.</p>
         </div>
-        <button class="governor-card reveal" type="button" data-governor-profile aria-haspopup="dialog" aria-controls="governor-profile-dialog" aria-label="View Kacpeu22's profile and other roles">
-          <span class="governor-avatar-frame">
-            <img class="governor-avatar" src="assets/kacpeu22-avatar.png" alt="" width="300" height="300" loading="lazy" decoding="async">
-          </span>
-          <span class="governor-details">
-            <span class="eyebrow">Governor of Westman Islands</span>
-            <span class="governor-name">Kacpeu22</span>
-            <span class="governor-handle">Minecraft username</span>
-            <span class="governor-profile-hint">View profile &amp; other roles <span aria-hidden="true">↗</span></span>
-          </span>
-        </button>
-        <dialog class="governor-profile-dialog" id="governor-profile-dialog" aria-labelledby="governor-profile-title" aria-describedby="governor-profile-description">
-          <button class="governor-profile-close" type="button" aria-label="Close profile">×</button>
-          <div class="governor-profile-heading">
-            <img src="assets/kacpeu22-avatar.png" alt="" width="96" height="96">
-            <div>
-              <p class="eyebrow">Governor of Westman Islands</p>
-              <h3 id="governor-profile-title">Kacpeu22</h3>
-              <p id="governor-profile-description">Minecraft username</p>
-            </div>
-          </div>
-          <div class="governor-profile-roles">
+        <article class="governor-profile reveal">
+          <button class="governor-card" type="button" data-governor-profile aria-expanded="false" aria-controls="governor-profile-roles">
+            <span class="governor-avatar-frame">
+              <img class="governor-avatar" src="assets/kacpeu22-avatar.png" alt="" width="300" height="300" loading="lazy" decoding="async">
+            </span>
+            <span class="governor-details">
+              <span class="eyebrow">Governor of Westman Islands</span>
+              <span class="governor-name">Kacpeu22</span>
+              <span class="governor-handle">Minecraft username</span>
+              <span class="governor-profile-hint">View other roles <span aria-hidden="true">↓</span></span>
+            </span>
+          </button>
+          <div class="governor-profile-roles" id="governor-profile-roles" hidden>
             <p class="eyebrow">Other roles</p>
             <ul>
               <li>Crown Prince of Iceland</li>
@@ -245,7 +236,7 @@
               <li>Director of the Icelandic Civil Aviation</li>
             </ul>
           </div>
-        </dialog>
+        </article>
       </section>
 
       <section class="community-section" id="community" aria-labelledby="community-title">

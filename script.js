@@ -126,38 +126,17 @@ if (islandDialog) {
   });
 }
 
-const governorProfileDialog = document.querySelector("#governor-profile-dialog");
-if (governorProfileDialog) {
-  let profileScrollPosition;
-  const restoreProfileScroll = () => {
-    if (!profileScrollPosition) return;
-
-    const position = profileScrollPosition;
-    window.scrollTo({ left: position.x, top: position.y, behavior: "instant" });
-    window.requestAnimationFrame(() => {
-      window.scrollTo({ left: position.x, top: position.y, behavior: "instant" });
-    });
-  };
-
-  document.querySelector("[data-governor-profile]").addEventListener("click", () => {
-    profileScrollPosition = { x: window.scrollX, y: window.scrollY };
-    governorProfileDialog.showModal();
-    restoreProfileScroll();
-  });
-
-  governorProfileDialog.querySelector(".governor-profile-close").addEventListener("click", () => {
-    governorProfileDialog.close();
-  });
-
-  governorProfileDialog.addEventListener("close", () => {
-    restoreProfileScroll();
-    window.setTimeout(() => {
-      profileScrollPosition = null;
-    }, 50);
-  });
-
-  governorProfileDialog.addEventListener("click", (event) => {
-    if (event.target === governorProfileDialog) governorProfileDialog.close();
+const governorProfileButton = document.querySelector("[data-governor-profile]");
+if (governorProfileButton) {
+  const roles = document.querySelector("#governor-profile-roles");
+  const hint = governorProfileButton.querySelector(".governor-profile-hint");
+  const hintArrow = hint.querySelector("span");
+  governorProfileButton.addEventListener("click", () => {
+    const isExpanded = governorProfileButton.getAttribute("aria-expanded") === "true";
+    governorProfileButton.setAttribute("aria-expanded", String(!isExpanded));
+    hint.firstChild.textContent = isExpanded ? "View other roles " : "Hide other roles ";
+    hintArrow.textContent = isExpanded ? "↓" : "↑";
+    roles.hidden = isExpanded;
   });
 }
 
