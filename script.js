@@ -128,12 +128,32 @@ if (islandDialog) {
 
 const governorProfileDialog = document.querySelector("#governor-profile-dialog");
 if (governorProfileDialog) {
+  let profileScrollPosition;
+  const restoreProfileScroll = () => {
+    if (!profileScrollPosition) return;
+
+    const position = profileScrollPosition;
+    window.scrollTo({ left: position.x, top: position.y, behavior: "instant" });
+    window.requestAnimationFrame(() => {
+      window.scrollTo({ left: position.x, top: position.y, behavior: "instant" });
+    });
+  };
+
   document.querySelector("[data-governor-profile]").addEventListener("click", () => {
+    profileScrollPosition = { x: window.scrollX, y: window.scrollY };
     governorProfileDialog.showModal();
+    restoreProfileScroll();
   });
 
   governorProfileDialog.querySelector(".governor-profile-close").addEventListener("click", () => {
     governorProfileDialog.close();
+  });
+
+  governorProfileDialog.addEventListener("close", () => {
+    restoreProfileScroll();
+    window.setTimeout(() => {
+      profileScrollPosition = null;
+    }, 50);
   });
 
   governorProfileDialog.addEventListener("click", (event) => {
